@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Editor directories
+.vscode/
+.idea/
+
+# clasp (Google Apps Script CLI) credentials — never commit these
+.clasprc.json
+.clasp.json
